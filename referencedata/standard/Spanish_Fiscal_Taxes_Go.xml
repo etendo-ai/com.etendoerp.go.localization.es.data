@@ -474,6 +474,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -528,6 +529,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -582,6 +584,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -636,6 +639,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -690,6 +694,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -744,6 +749,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -798,6 +804,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -852,6 +859,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -906,6 +914,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -960,6 +969,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1014,6 +1024,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1068,6 +1079,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1122,6 +1134,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1176,6 +1189,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1230,6 +1244,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1284,6 +1299,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1338,6 +1354,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1392,6 +1409,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="E4AE844640AD4003B09B95E7D857937C" entity-name="BusinessPartnerTaxCategory" identifier="Prestación Servicio Super Reducido RDL 11/2022"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1446,6 +1464,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1500,6 +1519,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1554,6 +1574,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1608,6 +1629,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1662,6 +1684,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1716,6 +1739,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1770,6 +1794,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1824,6 +1849,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1878,6 +1904,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1932,6 +1959,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -1986,6 +2014,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2040,6 +2069,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2094,6 +2124,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2148,6 +2179,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2202,6 +2234,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2256,6 +2289,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -2310,6 +2344,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2364,6 +2399,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2418,6 +2454,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2472,6 +2509,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2526,6 +2564,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2580,6 +2619,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2634,6 +2674,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2688,6 +2729,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2742,6 +2784,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2796,6 +2839,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2850,6 +2894,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="9B0630309621466F950BEF75CA909D3D" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (12%)"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2904,6 +2949,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="CC1A9753076A4FB6A7F7FF6BB9B48FEF" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores con Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -2958,6 +3004,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="CC1A9753076A4FB6A7F7FF6BB9B48FEF" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores con Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3012,6 +3059,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3066,6 +3114,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3120,6 +3169,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3174,6 +3224,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3228,6 +3279,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3282,6 +3334,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3336,6 +3389,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="33AECF7BEABF449FB371E9ACB3FE9DB1" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (10.5%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3390,6 +3444,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="C842ABFC1C8A449CA03698EB01CFFF41" entity-name="BusinessPartnerTaxCategory" identifier="Capital Mobiliario. Intereses"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3444,6 +3499,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3498,6 +3554,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3552,6 +3609,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3606,6 +3664,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3660,6 +3719,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3714,6 +3774,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3768,6 +3829,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3822,6 +3884,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3876,6 +3939,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3930,6 +3994,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -3984,6 +4049,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>true</cascade>
+    <businessPartnerTaxCategory id="B0F860FA2572418CB9EF00110921A6AB" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre &quot;bruto&quot; (IVA Incl.) (12%)"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4038,6 +4104,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4092,6 +4159,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4146,6 +4214,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4200,6 +4269,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4254,6 +4324,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4308,6 +4379,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4362,6 +4434,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6D1175929103486886DF4DEC595ADE98" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido RDL 8/2014"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4416,6 +4489,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4470,6 +4544,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4524,6 +4599,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="FFC905A3482944E7A2CDCAE21393A8FE" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4578,6 +4654,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4632,6 +4709,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4686,6 +4764,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4740,6 +4819,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4794,6 +4874,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4848,6 +4929,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4902,6 +4984,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -4956,6 +5039,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="33AECF7BEABF449FB371E9ACB3FE9DB1" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (10.5%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5010,6 +5094,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5064,6 +5149,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5118,6 +5204,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5172,6 +5259,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5226,6 +5314,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5280,6 +5369,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5334,6 +5424,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5388,6 +5479,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5442,6 +5534,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5496,6 +5589,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5550,6 +5644,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5604,6 +5699,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5658,6 +5754,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5712,6 +5809,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5766,6 +5864,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5820,6 +5919,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5874,6 +5974,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5928,6 +6029,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -5982,6 +6084,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -6036,6 +6139,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6090,6 +6194,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6144,6 +6249,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6198,6 +6304,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6252,6 +6359,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6306,6 +6414,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6360,6 +6469,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6414,6 +6524,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6468,6 +6579,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="FFC905A3482944E7A2CDCAE21393A8FE" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6522,6 +6634,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6576,6 +6689,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="18B8653C29EE47699BAE874CC5B8F9B6" entity-name="BusinessPartnerTaxCategory" identifier="Conferencias, seminarios, cursos y elab. obras científicas"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6630,6 +6744,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6684,6 +6799,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6738,6 +6854,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6792,6 +6909,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6846,6 +6964,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6900,6 +7019,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -6954,6 +7074,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7008,6 +7129,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7062,6 +7184,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7116,6 +7239,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7170,6 +7294,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7224,6 +7349,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7278,6 +7404,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7332,6 +7459,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7386,6 +7514,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7440,6 +7569,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7494,6 +7624,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7548,6 +7679,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7602,6 +7734,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7656,6 +7789,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="FFC905A3482944E7A2CDCAE21393A8FE" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7710,6 +7844,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7764,6 +7899,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7818,6 +7954,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7872,6 +8009,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7926,6 +8064,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -7980,6 +8119,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8034,6 +8174,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8088,6 +8229,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8142,6 +8284,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8196,6 +8339,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8250,6 +8394,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8304,6 +8449,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="18B8653C29EE47699BAE874CC5B8F9B6" entity-name="BusinessPartnerTaxCategory" identifier="Conferencias, seminarios, cursos y elab. obras científicas"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8358,6 +8504,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8412,6 +8559,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8466,6 +8614,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8520,6 +8669,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8574,6 +8724,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8628,6 +8779,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8682,6 +8834,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8736,6 +8889,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8790,6 +8944,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8844,6 +8999,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8898,6 +9054,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -8952,6 +9109,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9006,6 +9164,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9060,6 +9219,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9114,6 +9274,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9168,6 +9329,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9222,6 +9384,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9276,6 +9439,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9330,6 +9494,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9384,6 +9549,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9438,6 +9604,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9492,6 +9659,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9546,6 +9714,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9600,6 +9769,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9654,6 +9824,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9708,6 +9879,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9762,6 +9934,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9816,6 +9989,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="35DDA3DDFE844869A25BF02EC7F3BB0C" entity-name="BusinessPartnerTaxCategory" identifier="No declarable SII"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9870,6 +10044,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="30C3F9C20F764CCFAED1490B5039E0F4" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención. No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -9924,6 +10099,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -9978,6 +10154,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10032,6 +10209,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -10086,6 +10264,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="18B8653C29EE47699BAE874CC5B8F9B6" entity-name="BusinessPartnerTaxCategory" identifier="Conferencias, seminarios, cursos y elab. obras científicas"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10140,6 +10319,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10194,6 +10374,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10248,6 +10429,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10302,6 +10484,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10356,6 +10539,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10410,6 +10594,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10464,6 +10649,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10518,6 +10704,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10572,6 +10759,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10626,6 +10814,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10680,6 +10869,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10734,6 +10924,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10788,6 +10979,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10842,6 +11034,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10896,6 +11089,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="30C3F9C20F764CCFAED1490B5039E0F4" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención. No Residentes"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -10950,6 +11144,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11004,6 +11199,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11058,6 +11254,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11112,6 +11309,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11166,6 +11364,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11220,6 +11419,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11274,6 +11474,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11328,6 +11529,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11382,6 +11584,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11436,6 +11639,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11490,6 +11694,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11544,6 +11749,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11598,6 +11804,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11652,6 +11859,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11706,6 +11914,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11760,6 +11969,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11814,6 +12024,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11868,6 +12079,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11922,6 +12134,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -11976,6 +12189,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12030,6 +12244,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12084,6 +12299,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12138,6 +12354,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12192,6 +12409,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12246,6 +12464,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12300,6 +12519,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12354,6 +12574,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12408,6 +12629,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12462,6 +12684,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12516,6 +12739,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12570,6 +12794,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12624,6 +12849,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12678,6 +12904,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12732,6 +12959,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12786,6 +13014,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12840,6 +13069,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12894,6 +13124,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -12948,6 +13179,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="33AECF7BEABF449FB371E9ACB3FE9DB1" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (10.5%)"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13002,6 +13234,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13056,6 +13289,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13110,6 +13344,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13164,6 +13399,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13218,6 +13454,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -13272,6 +13509,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13326,6 +13564,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13380,6 +13619,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13434,6 +13674,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13488,6 +13729,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13542,6 +13784,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13596,6 +13839,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13650,6 +13894,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13704,6 +13949,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13758,6 +14004,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>B</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13812,6 +14059,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13866,6 +14114,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13920,6 +14169,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -13974,6 +14224,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14028,6 +14279,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14082,6 +14334,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14136,6 +14389,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14190,6 +14444,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14244,6 +14499,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -14298,6 +14554,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14352,6 +14609,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="9B0630309621466F950BEF75CA909D3D" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (12%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14406,6 +14664,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14460,6 +14719,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14514,6 +14774,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14568,6 +14829,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14622,6 +14884,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14676,6 +14939,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14730,6 +14994,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14784,6 +15049,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14838,6 +15104,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14892,6 +15159,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -14946,6 +15214,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15000,6 +15269,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15054,6 +15324,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos sin retención"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15108,6 +15379,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15162,6 +15434,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="C842ABFC1C8A449CA03698EB01CFFF41" entity-name="BusinessPartnerTaxCategory" identifier="Capital Mobiliario. Intereses"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15216,6 +15489,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15270,6 +15544,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15324,6 +15599,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15378,6 +15654,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15432,6 +15709,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15486,6 +15764,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15540,6 +15819,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15594,6 +15874,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15648,6 +15929,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15702,6 +15984,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15756,6 +16039,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15810,6 +16094,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15864,6 +16149,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15918,6 +16204,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -15972,6 +16259,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16026,6 +16314,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16080,6 +16369,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16134,6 +16424,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16188,6 +16479,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16242,6 +16534,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16296,6 +16589,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16350,6 +16644,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16404,6 +16699,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16458,6 +16754,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16512,6 +16809,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16566,6 +16864,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16620,6 +16919,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16674,6 +16974,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16728,6 +17029,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16782,6 +17084,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16836,6 +17139,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16890,6 +17194,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16944,6 +17249,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -16998,6 +17304,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17052,6 +17359,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17106,6 +17414,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17160,6 +17469,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17214,6 +17524,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17268,6 +17579,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17322,6 +17634,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17376,6 +17689,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="9B0630309621466F950BEF75CA909D3D" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre Base Imponible (12%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17430,6 +17744,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17484,6 +17799,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17538,6 +17854,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17592,6 +17909,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17646,6 +17964,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" entity-name="BusinessPartnerTaxCategory" identifier="Actividades agrícolas y ganaderas en general"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17700,6 +18019,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17754,6 +18074,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17808,6 +18129,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17862,6 +18184,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17916,6 +18239,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -17970,6 +18294,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18024,6 +18349,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18078,6 +18404,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18132,6 +18459,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18186,6 +18514,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18240,6 +18569,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18294,6 +18624,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18348,6 +18679,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="E4AE844640AD4003B09B95E7D857937C" entity-name="BusinessPartnerTaxCategory" identifier="Prestación Servicio Super Reducido RDL 11/2022"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18402,6 +18734,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18456,6 +18789,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18510,6 +18844,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18564,6 +18899,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18618,6 +18954,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F5C462E77B0B450FA23870A510B2D74B" entity-name="BusinessPartnerTaxCategory" identifier="Agencias de Publicidad"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18672,6 +19009,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18726,6 +19064,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18780,6 +19119,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18834,6 +19174,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18888,6 +19229,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18942,6 +19284,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="FFC905A3482944E7A2CDCAE21393A8FE" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -18996,6 +19339,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19050,6 +19394,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19104,6 +19449,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19158,6 +19504,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19212,6 +19559,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19266,6 +19614,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19320,6 +19669,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19374,6 +19724,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" entity-name="BusinessPartnerTaxCategory" identifier="Cesión derechos de imagen"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19428,6 +19779,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19482,6 +19834,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19536,6 +19889,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19590,6 +19944,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19644,6 +19999,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -19698,6 +20054,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19752,6 +20109,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19806,6 +20164,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19860,6 +20219,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19914,6 +20274,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -19968,6 +20329,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20022,6 +20384,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B0F860FA2572418CB9EF00110921A6AB" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre &quot;bruto&quot; (IVA Incl.) (12%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20076,6 +20439,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20130,6 +20494,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20184,6 +20549,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20238,6 +20604,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20292,6 +20659,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20346,6 +20714,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20400,6 +20769,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20454,6 +20824,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20508,6 +20879,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20562,6 +20934,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20616,6 +20989,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20670,6 +21044,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20724,6 +21099,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20778,6 +21154,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20832,6 +21209,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20886,6 +21264,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B0F860FA2572418CB9EF00110921A6AB" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial Agrario sobre &quot;bruto&quot; (IVA Incl.) (12%)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20940,6 +21319,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -20994,6 +21374,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21048,6 +21429,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21102,6 +21484,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21156,6 +21539,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21210,6 +21594,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21264,6 +21649,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21318,6 +21704,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21372,6 +21759,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21426,6 +21814,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21480,6 +21869,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21534,6 +21924,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="CC1A9753076A4FB6A7F7FF6BB9B48FEF" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores con Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21588,6 +21979,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21642,6 +22034,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21696,6 +22089,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21750,6 +22144,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21804,6 +22199,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21858,6 +22254,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21912,6 +22309,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -21966,6 +22364,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22020,6 +22419,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22074,6 +22474,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22128,6 +22529,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B282C0EFA7FE4D819A0986E3CAE1B3B0" entity-name="BusinessPartnerTaxCategory" identifier="Régimen Especial de Bienes Usados"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22182,6 +22584,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22236,6 +22639,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22290,6 +22694,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22344,6 +22749,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22398,6 +22804,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22452,6 +22859,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22506,6 +22914,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22560,6 +22969,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -22614,6 +23024,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22668,6 +23079,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22722,6 +23134,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22776,6 +23189,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22830,6 +23244,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22884,6 +23299,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>40</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22938,6 +23354,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -22992,6 +23409,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23046,6 +23464,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23100,6 +23519,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23154,6 +23574,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23208,6 +23629,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F5C462E77B0B450FA23870A510B2D74B" entity-name="BusinessPartnerTaxCategory" identifier="Agencias de Publicidad"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23262,6 +23684,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23316,6 +23739,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23370,6 +23794,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23424,6 +23849,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>30</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23478,6 +23904,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23532,6 +23959,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="30C3F9C20F764CCFAED1490B5039E0F4" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención. No Residentes"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23586,6 +24014,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23640,6 +24069,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="C842ABFC1C8A449CA03698EB01CFFF41" entity-name="BusinessPartnerTaxCategory" identifier="Capital Mobiliario. Intereses"/>
     <lineNo>10</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23694,6 +24124,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23748,6 +24179,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23802,6 +24234,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23856,6 +24289,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23910,6 +24344,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -23964,6 +24399,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24018,6 +24454,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24072,6 +24509,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24126,6 +24564,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" entity-name="BusinessPartnerTaxCategory" identifier="Estimación objetiva por módulos (autónomos)"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24180,6 +24619,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24234,6 +24674,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24288,6 +24729,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24342,6 +24784,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="CC1A9753076A4FB6A7F7FF6BB9B48FEF" entity-name="BusinessPartnerTaxCategory" identifier="Revendedores con Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24396,6 +24839,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24450,6 +24894,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24504,6 +24949,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24558,6 +25004,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24612,6 +25059,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F5C462E77B0B450FA23870A510B2D74B" entity-name="BusinessPartnerTaxCategory" identifier="Agencias de Publicidad"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24666,6 +25114,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24720,6 +25169,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24774,6 +25224,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -24828,6 +25279,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24882,6 +25334,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>20</lineNo>
     <withholdingTax>true</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24936,6 +25389,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -24990,6 +25444,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25044,6 +25499,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" entity-name="BusinessPartnerTaxCategory" identifier="Comercio Minorista"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25098,6 +25554,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25152,6 +25609,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25206,6 +25664,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25260,6 +25719,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25314,6 +25774,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" entity-name="BusinessPartnerTaxCategory" identifier="Arrendamientos con retención"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25368,6 +25829,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25422,6 +25884,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25476,6 +25939,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -25530,6 +25994,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25584,6 +26049,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25638,6 +26104,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25692,6 +26159,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25746,6 +26214,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25800,6 +26269,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25854,6 +26324,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25908,6 +26379,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -25962,6 +26434,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -26016,6 +26489,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26070,6 +26544,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26124,6 +26599,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26178,6 +26654,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26232,6 +26709,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26286,6 +26764,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26340,6 +26819,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26394,6 +26874,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26448,6 +26929,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26502,6 +26984,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>30</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26556,6 +27039,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26610,6 +27094,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26664,6 +27149,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>true</notTaxable>
@@ -26718,6 +27204,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26772,6 +27259,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26826,6 +27314,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26880,6 +27369,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26934,6 +27424,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Reducido"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -26988,6 +27479,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27042,6 +27534,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27096,6 +27589,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27150,6 +27644,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27204,6 +27699,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27258,6 +27754,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27312,6 +27809,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27366,6 +27864,7 @@
     <taxExempt>true</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27420,6 +27919,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27474,6 +27974,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27528,6 +28029,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" entity-name="BusinessPartnerTaxCategory" identifier="Servicios Profesionales Normal"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27582,6 +28084,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27636,6 +28139,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27690,6 +28194,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27744,6 +28249,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>S</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" entity-name="BusinessPartnerTaxCategory" identifier="Recargo de Equivalencia"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27798,6 +28304,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>20</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27852,6 +28359,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -27906,6 +28414,7 @@
     <taxExempt>false</taxExempt>
     <salesPurchaseType>P</salesPurchaseType>
     <cascade>false</cascade>
+    <businessPartnerTaxCategory xsi:nil="true"/>
     <lineNo>10</lineNo>
     <withholdingTax>false</withholdingTax>
     <notTaxable>false</notTaxable>
@@ -36021,6 +36530,167 @@
     <description xsi:nil="true"/>
     <aeat390Factorymethod xsi:nil="true"/>
   </OBTL_Tax_Report_Group>
+  <BusinessPartnerTaxCategory id="18B8653C29EE47699BAE874CC5B8F9B6" identifier="Conferencias, seminarios, cursos y elab. obras científicas">
+    <id>18B8653C29EE47699BAE874CC5B8F9B6</id>
+    <active>true</active>
+    <name>Conferencias, seminarios, cursos y elab. obras científicas</name>
+    <description>Realización de conferencias, seminarios, cursos y elaboración de obras científicas o literarias</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="1FADFACFFB2C4FCC9C81B2D54B911324" identifier="Servicios Profesionales No Residentes">
+    <id>1FADFACFFB2C4FCC9C81B2D54B911324</id>
+    <active>true</active>
+    <name>Servicios Profesionales No Residentes</name>
+    <description>Servicios Profesionales No Residentes</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="2649D3F27DDF4017AAD839DCFC2C52DF" identifier="Comercio Minorista">
+    <id>2649D3F27DDF4017AAD839DCFC2C52DF</id>
+    <active>true</active>
+    <name>Comercio Minorista</name>
+    <description>Operaciones con Comercio Minorista</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="30C3F9C20F764CCFAED1490B5039E0F4" identifier="Arrendamientos con retención. No Residentes">
+    <id>30C3F9C20F764CCFAED1490B5039E0F4</id>
+    <active>true</active>
+    <name>Arrendamientos con retención. No Residentes</name>
+    <description>Arrendamientos con retención. No Residentes</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="33AECF7BEABF449FB371E9ACB3FE9DB1" identifier="Régimen Especial Agrario sobre Base Imponible (10.5%)">
+    <id>33AECF7BEABF449FB371E9ACB3FE9DB1</id>
+    <active>true</active>
+    <name>Régimen Especial Agrario sobre Base Imponible (10.5%)</name>
+    <description>Régimen Especial Agrario sobre Base Imponible (10.5%)</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="35DDA3DDFE844869A25BF02EC7F3BB0C" identifier="No declarable SII">
+    <id>35DDA3DDFE844869A25BF02EC7F3BB0C</id>
+    <active>true</active>
+    <name>No declarable SII</name>
+    <description>No declarable SII</description>
+    <aeatsiiDeclarable>false</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="3F7199511AA140BB8C9CE54E6305F59E" identifier="Recargo de Equivalencia">
+    <id>3F7199511AA140BB8C9CE54E6305F59E</id>
+    <active>true</active>
+    <name>Recargo de Equivalencia</name>
+    <description>Recargo de Equivalencia</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="53A9D93DF9724FAD814F3508657AA87D" identifier="Arrendamientos sin retención">
+    <id>53A9D93DF9724FAD814F3508657AA87D</id>
+    <active>true</active>
+    <name>Arrendamientos sin retención</name>
+    <description>Arrendamientos sin retención</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="6D1175929103486886DF4DEC595ADE98" identifier="Servicios Profesionales Reducido RDL 8/2014">
+    <id>6D1175929103486886DF4DEC595ADE98</id>
+    <active>true</active>
+    <name>Servicios Profesionales Reducido RDL 8/2014</name>
+    <description>Servicios Profesionales Reducido RDL 8/2014</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="6F1038F16666461C91EE6F9012AF78A6" identifier="Servicios Profesionales Reducido">
+    <id>6F1038F16666461C91EE6F9012AF78A6</id>
+    <active>true</active>
+    <name>Servicios Profesionales Reducido</name>
+    <description>Servicios Profesionales Reducido</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="6FE04AEDA57F419F92D567F0E003E049" identifier="Cesión derechos de imagen">
+    <id>6FE04AEDA57F419F92D567F0E003E049</id>
+    <active>true</active>
+    <name>Cesión derechos de imagen</name>
+    <description>Cesión derechos de imagen</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="8FD87FD403204F15B8F49923E547F72A" identifier="Estimación objetiva por módulos (autónomos)">
+    <id>8FD87FD403204F15B8F49923E547F72A</id>
+    <active>true</active>
+    <name>Estimación objetiva por módulos (autónomos)</name>
+    <description>Estimación objetiva por módulos (autónomos)</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="9B0630309621466F950BEF75CA909D3D" identifier="Régimen Especial Agrario sobre Base Imponible (12%)">
+    <id>9B0630309621466F950BEF75CA909D3D</id>
+    <active>true</active>
+    <name>Régimen Especial Agrario sobre Base Imponible (12%)</name>
+    <description>Régimen Especial Agrario sobre Base Imponible (12%)</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="AA6A1E7409E74A7382478A822CD2B1E7" identifier="Actividades agrícolas y ganaderas en general">
+    <id>AA6A1E7409E74A7382478A822CD2B1E7</id>
+    <active>true</active>
+    <name>Actividades agrícolas y ganaderas en general</name>
+    <description>Actividades agrícolas y ganaderas en general</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="B0F860FA2572418CB9EF00110921A6AB" identifier="Régimen Especial Agrario sobre &quot;bruto&quot; (IVA Incl.) (12%)">
+    <id>B0F860FA2572418CB9EF00110921A6AB</id>
+    <active>true</active>
+    <name>Régimen Especial Agrario sobre "bruto" (IVA Incl.) (12%)</name>
+    <description>Régimen Especial Agrario sobre "bruto" (IVA Incl.) (12%)</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="B282C0EFA7FE4D819A0986E3CAE1B3B0" identifier="Régimen Especial de Bienes Usados">
+    <id>B282C0EFA7FE4D819A0986E3CAE1B3B0</id>
+    <active>true</active>
+    <name>Régimen Especial de Bienes Usados</name>
+    <description>Régimen Especial de Bienes Usados</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="B6DBAEBEE8404DF3B7547D30D1924320" identifier="Servicios Profesionales Normal">
+    <id>B6DBAEBEE8404DF3B7547D30D1924320</id>
+    <active>true</active>
+    <name>Servicios Profesionales Normal</name>
+    <description>Servicios Profesionales Normal</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="C842ABFC1C8A449CA03698EB01CFFF41" identifier="Capital Mobiliario. Intereses">
+    <id>C842ABFC1C8A449CA03698EB01CFFF41</id>
+    <active>true</active>
+    <name>Capital Mobiliario. Intereses</name>
+    <description>Capital Mobiliario. Intereses</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="CC1A9753076A4FB6A7F7FF6BB9B48FEF" identifier="Revendedores con Recargo de Equivalencia">
+    <id>CC1A9753076A4FB6A7F7FF6BB9B48FEF</id>
+    <active>true</active>
+    <name>Revendedores con Recargo de Equivalencia</name>
+    <description>Revendedores con Recargo de Equivalencia</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="E4AE844640AD4003B09B95E7D857937C" identifier="Prestación Servicio Super Reducido RDL 11/2022">
+    <id>E4AE844640AD4003B09B95E7D857937C</id>
+    <active>true</active>
+    <name>Prestación Servicio Super Reducido RDL 11/2022</name>
+    <description>Prestación Servicio Super Reducido RDL 11/2022</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="F5C462E77B0B450FA23870A510B2D74B" identifier="Agencias de Publicidad">
+    <id>F5C462E77B0B450FA23870A510B2D74B</id>
+    <active>true</active>
+    <name>Agencias de Publicidad</name>
+    <description>Agencias de Publicidad</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="F7FB7796D4474D368A6789C0BB4E099F" identifier="Arrendamientos con retención">
+    <id>F7FB7796D4474D368A6789C0BB4E099F</id>
+    <active>true</active>
+    <name>Arrendamientos con retención</name>
+    <description>Arrendamientos con retención</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
+  <BusinessPartnerTaxCategory id="FFC905A3482944E7A2CDCAE21393A8FE" identifier="Revendedores">
+    <id>FFC905A3482944E7A2CDCAE21393A8FE</id>
+    <active>true</active>
+    <name>Revendedores</name>
+    <description>Revendedores</description>
+    <aeatsiiDeclarable>true</aeatsiiDeclarable>
+  </BusinessPartnerTaxCategory>
   <FinancialMgmtTaxZone id="000335FA5F0E4338BAEB0B43899DFA38" identifier="Prestación servicios no residente 0% -19%R (-19%) - Exento Servicios - Zambia -  - Spain - ">
     <id>000335FA5F0E4338BAEB0B43899DFA38</id>
     <active>true</active>
